@@ -1,2 +1,2 @@
-# charfauros.github.io
-Public resume
+# Antonio Charfauros
+This is my public resume
